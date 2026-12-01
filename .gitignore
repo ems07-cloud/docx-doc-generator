@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+*.sqlite3
+.env
+config.toml
+.pytest_cache/
+_tmp/
+out/
+templates/
+deals.xlsx
+demo_out/
